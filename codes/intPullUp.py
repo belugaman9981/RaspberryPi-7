@@ -21,6 +21,8 @@ try:
         if readVal == 0:
             GPIO.output(outPin, 1)
             
+        sleep(delay)
+        
 except KeyboardInterrupt:
     GPIO.cleanup()
     print()
